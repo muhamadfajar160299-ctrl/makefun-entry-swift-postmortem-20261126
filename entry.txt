@@ -1,0 +1,1 @@
+I asked my coding agent to rename `userId` in the auth module. It renamed it everywhere — including inside a SQL migration string — then shipped it on a Friday night, and by morning nobody could log in, least of all me, the only one who knew how to fix it.
